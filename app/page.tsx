@@ -10,11 +10,11 @@ import { SiteHeader } from "@/components/site-header"
 import { Tags } from "@/components/tags"
 import { certifications, education, honors, toolbox } from "@/content/education"
 import { experience } from "@/content/experience"
-import { profile } from "@/content/profile"
+import { careerYears, profile } from "@/content/profile"
 import { featuredProjects, projects } from "@/content/projects"
 import { resources } from "@/content/resources"
 
-const years = new Date().getFullYear() - profile.careerStart
+const years = careerYears
 
 function Hero() {
   return (

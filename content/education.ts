@@ -7,15 +7,26 @@ export const education = [
 
 export const certifications = [
   "Building with the Claude API",
-  "Flutter Development Using Dart",
+  "Introduction to Model Context Protocol",
+  "Introduction to Agent Skills",
+  "Claude Code in Action",
   "Google People Management Essentials",
+  "Google Cloud Fundamentals: Core Infrastructure",
+  "KIBO Developer Certification",
+  "Arc Certified Remote Developer",
+  "Flutter Development Using Dart",
+  "React Native Nanodegree (Udacity)",
+  "Learning React Native",
   "Ionic 4.0 Essential Training",
+  "Scrum Master Certified",
+  "Six Sigma Yellow Belt Professional",
 ] as const
 
 export const honors = [
   "Cisco CCNA 1, 2, and 3 Discovery, honorific mentions",
   "Cisco IT Essentials, honorific mention",
   "ExpoIngeniería 2013, institutional finalist",
+  "Liceo San José de Alajuela, year grades honorific mention (2011)",
 ] as const
 
 /** Grouped the way recruiters scan: what I build with, not percentages. */
