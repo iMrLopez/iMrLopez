@@ -10,7 +10,7 @@ const nextConfig = {
   trailingSlash: true,
   // Set by CI from actions/configure-pages: "/<repo>" on *.github.io, "" on the custom domain.
   basePath: process.env.PAGES_BASE_PATH || "",
-  // Static hosting has no image optimizer; screenshots are pre-sized by scripts/screenshots.mjs.
+  // Static hosting has no image optimizer; screenshots are pre-sized by scripts/screenshots.ts.
   images: { unoptimized: true },
   env: {
     NEXT_PUBLIC_CARD_EMAIL_ENC: encode(process.env.CARD_EMAIL),

@@ -51,7 +51,7 @@ const personJsonLd = {
   address: { "@type": "PostalAddress", addressLocality: "San José", addressCountry: "CR" },
   alumniOf: [...new Set(education.map((e) => e.school))].map((name) => ({ "@type": "CollegeOrUniversity", name })),
   knowsLanguage: ["es", "en"],
-  sameAs: [profile.linkedin, profile.github, profile.youtube],
+  sameAs: [profile.linkedin, profile.github, profile.youtube, profile.instagram],
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
