@@ -11,7 +11,7 @@ export const profile = {
   bio: `Senior software engineer with ${careerYears} years shipping web and mobile products end to end, from React Native apps to Django and NestJS backends, and lately a lot of applied AI. I lead security compliance for about 140 people across 18 teams at Cisco, where I built SHIELD, our vulnerability and compliance reporting platform. I've also shipped payment systems at DrChrono and Tone, and I run MyndsIT, my studio for client work and my own SaaS products (Rentivo, Mobifactura, Travelix, Orvis).`,
   location: "San José, Costa Rica",
   timezone: "UTC−6",
-  languages: ["Spanish (native)", "English (bilingual)", "Chinese (elementary)"],
+  languages: ["Spanish (native)", "English (bilingual, C1)", "Chinese (elementary)"],
   careerStart,
   availableForWork: true,
   site: "https://www.marnylopez.com",

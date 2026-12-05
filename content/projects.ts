@@ -19,7 +19,7 @@ export const projects: Project[] = [
     featured: true,
     details: [
       "Travelix is where a friend group plans a trip and settles the tab: shared itineraries, expenses split as you go, and balances everyone can see.",
-      "It shipped on Google Play first as a Flutter app with a Node.js and Firebase backend. Version 2 is a rewrite in React 19, Vite, and Tailwind wrapped with Capacitor, with a shared core package for the Firestore data layer so web and mobile share one codebase.",
+      "It shipped on Google Play first as a Flutter app with a Node.js and Firebase backend, then moved to React Native. Version 2 is a rewrite in React 19, Vite, and Tailwind wrapped with Capacitor, with a shared core package for the Firestore data layer so web and mobile share one codebase.",
       "AI now helps track expenses and plan the trip itself.",
     ],
   },
@@ -142,6 +142,7 @@ export const projects: Project[] = [
     start: 2026,
     org: "MyndsIT",
     stack: ["Next.js", "TypeScript"],
+    site: "https://crgimnasios.com",
   },
   {
     slug: "gativo",
