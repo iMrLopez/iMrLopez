@@ -128,6 +128,17 @@ export const projects: Project[] = [
   },
 
   {
+    slug: "tenaz",
+    name: "Tenaz",
+    summary: "Workout tracking app for Costa Rica: log your training and keep streaks with friends.",
+    start: 2026,
+    ongoing: true,
+    org: "MyndsIT",
+    role: "Founder",
+    stack: ["React", "Vite", "Capacitor", "Firebase", "Tailwind"],
+    site: "https://tenaz.fit",
+  },
+  {
     slug: "smartcontrol",
     name: "SmartControl",
     summary: "Fleet management app for tracking vehicles, assignments, maintenance, and fuel spend.",
